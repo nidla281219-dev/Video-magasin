@@ -5,6 +5,8 @@ import { Logo } from "./HelloWorld/Logo";
 import { Title } from "./HelloWorld/Title";
 import { CashNGoPromo } from "./CashNGo/CashNGoPromo";
 import { DURATION, FPS, HEIGHT, WIDTH } from "./CashNGo/theme";
+import { PopPromo } from "./CashNGoPop/PopPromo";
+import { DURATION as POP_DURATION } from "./CashNGoPop/theme";
 
 // Each <Composition> is an entry in the sidebar!
 
@@ -58,6 +60,15 @@ export const RemotionRoot: React.FC = () => {
         id="CashNGoPromo"
         component={CashNGoPromo}
         durationInFrames={DURATION}
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+      <Composition
+        // Instagram Reel: Pop & mangas (9:16)
+        id="CashNGoPop"
+        component={PopPromo}
+        durationInFrames={POP_DURATION}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
