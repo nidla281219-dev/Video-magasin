@@ -1,0 +1,51 @@
+import json
+STYLE=("Stylized 3D cartoon render, cel-shaded with clean thin black outlines, soft warm lighting, vibrant saturated colors, "
+"same art style as the reference image. Educational explainer style, vertical composition, keep the top fifth and bottom fifth calm and simple for captions. "
+"No text, no letters, no numbers, no logos, no brand marks. ")
+HERO="the hero sneaker: a low-top running sneaker, red upper with a curved white side stripe, white foam midsole with a small clear air bubble window, gum-brown rubber outsole, white laces"
+P=[
+(0.0,"VIDEO","Close-up, "+HERO+" falling from above onto a green self-healing cutting mat with white grid lines on a wooden workbench, pegboard with colorful tools behind, a red price tag on a string attached to the sneaker"),
+(2.5,"","On the wooden workbench, a cute miniature cartoon factory building with a chimney and small smoke puff, next to "+HERO+", green cutting mat"),
+(5.7,"","Top-down view of "+HERO+" standing on a pile of plain green banknotes on the green cutting mat, many banknotes flying away into the air, question-mark feeling"),
+(8.1,"VIDEO","Close-up of a big yellow utility cutter knife slicing "+HERO+" lengthwise in half on the green cutting mat, clean cut revealing inner layers"),
+(9.3,"","Extreme close-up of the gum-brown rubber outsole of the sneaker lying alone on the green cutting mat, deep tread pattern, tweezers nearby"),
+(11.4,"","Extreme close-up of the white foam midsole layer cut in half, porous foam texture, a clear air bubble capsule glowing softly in its heel, on the green cutting mat"),
+(14.7,"","A thin soft insole layer floating above the cut sneaker on the green cutting mat, gentle glow, close-up"),
+(16.5,"","Extreme close-up of the red fabric mesh upper of the sneaker, woven textile texture, a magnifying glass over it"),
+(17.5,"","Close-up of white shoe laces being pulled out of the sneaker with tweezers on the green cutting mat"),
+(19.1,"","Exploded view: all the layers of the sneaker (outsole, foam midsole with air bubble, insole, red upper, laces) floating stacked above the green cutting mat on the workbench, dotted guide lines"),
+(20.3,"","A small vintage globe on the workbench turned to show Southeast Asia, with a tiny red pin on Vietnam, sneaker beside it"),
+(22.2,"","Raw materials laid out on the green cutting mat: rolls of red fabric, sheets of white foam, blocks of brown rubber, spools of white lace"),
+(23.2,"","Toy-like diorama of a sneaker factory interior with rows of industrial sewing machines and conveyor belts"),
+(23.9,"","Toy-like diorama: small cartoon factory workers with round heads assembling red sneakers on an assembly line, busy and cheerful"),
+(25.3,"","The miniature cartoon factory building on the workbench with a small stack of gold coins on its roof"),
+(26.6,"","The sneaker on the green cutting mat next to a neat small stack of plain green banknotes, spotlight"),
+(28.5,"VIDEO","A toy container cargo ship sailing across a blue paper ocean on the wooden workbench, small waves, colorful containers"),
+(31.1,"","Close-up of an open shipping container packed with hundreds of identical shoe boxes"),
+(33.6,"","A single tiny gold coin next to a shoe box on the green cutting mat, dramatic small scale"),
+(35.2,"","Toy diorama of a big modern sports-brand headquarters building with glass walls, a delivery truck arriving with shoe boxes"),
+(37.9,"","Toy diorama of a sneaker shop counter, a cartoon seller with round head receiving a shoe box"),
+(38.7,"","A medium stack of plain green banknotes next to the sneaker on the green cutting mat"),
+(40.6,"","A cute pink piggy bank on the workbench with plain green banknotes going into its slot"),
+(43.8,"VIDEO","Plain green banknotes flying out of a pink piggy bank one by one and away into the air on the workbench"),
+(45.2,"","A designer's desk with sneaker sketches on paper, colored markers, a drawing tablet"),
+(46.1,"","A testing lab: the sneaker clamped in a mechanical bending machine, a scientist with round head in a white coat watching"),
+(47.0,"","Toy diorama of an office floor full of cartoon employees with round heads at desks with computers"),
+(48.5,"","A giant city billboard showing a huge sneaker picture, TV cameras and spotlights in front"),
+(49.7,"","A mountain of plain green banknotes as tall as a building, tiny cartoon people at its foot looking up"),
+(52.4,"","A generic cartoon basketball player with round head (not a real person) dunking in a stadium full of camera flashes, wearing red sneakers"),
+(53.9,"","A tiny stack of only four gold coins alone in the middle of the big green cutting mat, single spotlight, lots of empty space"),
+(59.8,"","Toy diorama of a sneaker store interior with walls of sneakers on shelves, warm lights"),
+(62.2,"","Toy diorama: the sneaker store storefront with a big key and a rent envelope, cartoon sellers with round heads folding shoe boxes"),
+(63.9,"","A stock room with tall shelves full of shoe boxes, a cartoon employee with round head on a ladder"),
+(65.2,"","An open old cash register with only a few gold coins inside"),
+(67.1,"","Two identical red sneakers side by side on the green cutting mat, one plain without side stripe, one with the white curved side stripe, comparison"),
+(69.9,"","A small heap of raw brown rubber chunks next to the shiny hero sneaker on the green cutting mat"),
+(72.7,"VIDEO","Close-up of the white curved side stripe on the sneaker starting to glow golden, light rays, sparkles"),
+(74.0,"","1985 retro scene: a 1980s basketball arena, crowd, a red-black-white high-top basketball sneaker on a pedestal in a spotlight"),
+(77.0,"","1980s street scene: a long queue of cartoon people with round heads in 80s clothes outside a shoe store, holding shoe boxes, banknotes raining"),
+(80.1,"","Back on the workbench: the hero sneaker on the green cutting mat in warm lamp light, beside it the same sneaker without any side stripe, both facing camera"),
+(84.7,"","Wide cozy view of the whole workbench with the pegboard of tools, the yellow lamp and the sneaker on the green cutting mat, inviting"),
+]
+json.dump([{"t":t,"video":v=="VIDEO","prompt":STYLE+p} for t,v,p in P],open('plans_images.json','w'),ensure_ascii=False,indent=1)
+print(len(P),'images,',sum(1 for x in P if x[1]),'vidéos')

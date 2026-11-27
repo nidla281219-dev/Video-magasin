@@ -1,0 +1,34 @@
+<!doctype html><html><head><meta charset="utf-8"><style>@font-face{font-family:L;src:url(lilita.woff2)}body{margin:0;background:#000}</style></head><body>
+<canvas id="out" width="1080" height="1920"></canvas>
+<script>
+const out=document.getElementById('out'),X=out.getContext('2d');let M,BASE,CACHE={};
+const cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v)),ease=v=>{v=cl(v);return v<.5?2*v*v:1-(-2*v+2)**2/2},back=v=>{v=cl(v);const c=1.9;return 1+(c+1)*(v-1)**3+c*(v-1)**2};
+function img(src){if(CACHE[src])return CACHE[src];const p=new Promise(r=>{const i=new Image();i.onload=()=>r(i);i.onerror=()=>r(null);i.src=src});CACHE[src]=p;if(Object.keys(CACHE).length>200){for(const k of Object.keys(CACHE).slice(0,50))if(k.includes('/v'))delete CACHE[k];}return p;}
+window.setup=async(m,base)=>{M=m;BASE=base;await Promise.all(m.plans.map(p=>img(base+p.img)));await document.fonts.load('80px L');};
+function cover(im,box,s,fx,fy){const sx=box[0]*im.width,sy=box[1]*im.height,sw=(box[2]-box[0])*im.width,sh=(box[3]-box[1])*im.height;
+ const k=Math.max(1080/sw,1920/sh)*s,w=sw*k,h=sh*k;const x=540-w*fx,y=960-h*fy;X.drawImage(im,sx,sy,sw,sh,x+(w-1080)*(fx-.5)*0,y,w,h);}
+async function shot(p,t){const u=(t-p.t0)/(p.t1-p.t0),e=ease(u);let s=1.04,fx=.5,fy=.5;
+ if(p.mv==='in')s=1.04+.12*e;else if(p.mv==='out')s=1.16-.12*e;else if(p.mv==='gauche'){s=1.14;fx=.5+.05-.1*e}else{s=1.14;fx=.5-.05+.1*e}
+ const pun=cl((t-p.t0)/.22);s*=1+.05*(1-back(pun))*0+.04*(1-ease(pun));
+ if(p.vid){const n=Math.min(p.nb,1+Math.floor((t-p.t0)*30*p.vit));const im=await img(BASE+p.vid+'/'+String(n).padStart(4,'0')+'.jpg');if(im){cover(im,[0,0,1,1],1.02+.03*e,.5,.5);return;}}
+ const im=await img(BASE+p.img);cover(im,p.box,s,fx,fy);}
+function rr(x,y,w,h,r){X.beginPath();X.roundRect(x,y,w,h,r);X.fill();}
+function ligne(l,y,size,col,maxw=840){X.font=`${size}px L`;const parts=l.split(/(\*[^*]+\*)/).filter(Boolean).map(s=>s.startsWith('*')?[s.slice(1,-1),1]:[s,0]);
+ let w=parts.reduce((a,[s])=>a+X.measureText(s).width,0);const k=w>maxw?maxw/w:1;X.save();X.translate(510,y);X.scale(k,k);let x=-w/2;
+ for(const [s,j] of parts){X.lineJoin='round';X.lineWidth=size*.17;X.strokeStyle='#16161d';X.strokeText(s,x,0);X.fillStyle=j?'#ffd23a':col;X.fillText(s,x,0);x+=X.measureText(s).width;}X.restore();}
+function texte(o,t){if(t<o.t0||t>=o.t1)return;const k=back((t-o.t0)/.22),f=cl((o.t1-t)/.12);X.save();X.globalAlpha=f;X.textBaseline='middle';X.textAlign='left';
+ if(o.type==='tag'){X.translate(510,330);X.scale(k,k);X.font='86px L';const w=X.measureText(o.txt).width+70;X.fillStyle='#16161d';rr(-w/2-7,-60,w+14,120,32);X.fillStyle='#ffd23a';rr(-w/2,-53,w,106,28);X.fillStyle='#16161d';X.fillText(o.txt,-w/2+35,5);}
+ else{const big=o.type==='gros',size=big?190:150,ls=o.txt.split('\n');X.translate(510,big?360:330);X.scale(k,k);X.rotate(-.025);X.translate(-510,0);
+  ls.forEach((l,i)=>ligne(big?'*'+l+'*':l,(i-(ls.length-1)/2)*size*1.0,size,'#fff'));}
+ X.restore();}
+function caption(t,mots){let i=-1;for(let j=0;j<mots.length;j++)if(mots[j].s<=t+.02)i=j;if(i<0||t>mots[i].e+.6)return;
+ if(!mots._g){let a=0;mots._g=mots.map((w,j)=>{const r=a;if(/[.,;:!?…]$/.test(w.w)||j-a>=2)a=j+1;return r;});}
+ const g=mots._g[i];let e=g;while(e<mots.length&&mots._g[e]===g)e++;const grp=mots.slice(g,e);X.save();X.font='66px L';X.textBaseline='middle';
+ const parts=grp.map(w=>w.w.replace(/[.,;:!?…]+$/,''));const sp=18,ws=parts.map(p=>X.measureText(p).width),tw=ws.reduce((a,b)=>a+b,0)+sp*(parts.length-1);
+ const sc=tw>800?800/tw:1;X.translate(510,1450);X.scale(sc,sc);const x0=-tw/2;X.fillStyle='rgba(22,22,29,.95)';rr(x0-30,-52,tw+60,104,30);X.fillStyle='#fff';rr(x0-24,-46,tw+48,92,26);
+ let x=x0;parts.forEach((p,k)=>{X.fillStyle=(g+k===i)?'#e01e26':'#16161d';X.fillText(p,x,4);x+=ws[k]+sp;});X.restore();}
+window.frame=async(t)=>{let p=M.plans[0];for(const q of M.plans)if(t>=q.t0)p=q;X.fillStyle='#000';X.fillRect(0,0,1080,1920);await shot(p,t);
+ // léger vignettage pour la lisibilité
+ const g=X.createLinearGradient(0,0,0,1920);g.addColorStop(0,'rgba(0,0,0,.28)');g.addColorStop(.25,'rgba(0,0,0,0)');g.addColorStop(.7,'rgba(0,0,0,0)');g.addColorStop(1,'rgba(0,0,0,.3)');X.fillStyle=g;X.fillRect(0,0,1080,1920);
+ for(const o of M.textes)texte(o,t);caption(t,MOTS);return out.toDataURL('image/jpeg',.92);};
+</script></body></html>

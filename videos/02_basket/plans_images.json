@@ -1,0 +1,212 @@
+[
+ {
+  "t": 0.0,
+  "video": true,
+  "prompt": "Stylized 3D cartoon render, cel-shaded with clean thin black outlines, soft warm lighting, vibrant saturated colors, same art style as the reference image. Educational explainer style, vertical composition, keep the top fifth and bottom fifth calm and simple for captions. No text, no letters, no numbers, no logos, no brand marks. Close-up, the hero sneaker: a low-top running sneaker, red upper with a curved white side stripe, white foam midsole with a small clear air bubble window, gum-brown rubber outsole, white laces falling from above onto a green self-healing cutting mat with white grid lines on a wooden workbench, pegboard with colorful tools behind, a red price tag on a string attached to the sneaker"
+ },
+ {
+  "t": 2.5,
+  "video": false,
+  "prompt": "Stylized 3D cartoon render, cel-shaded with clean thin black outlines, soft warm lighting, vibrant saturated colors, same art style as the reference image. Educational explainer style, vertical composition, keep the top fifth and bottom fifth calm and simple for captions. No text, no letters, no numbers, no logos, no brand marks. On the wooden workbench, a cute miniature cartoon factory building with a chimney and small smoke puff, next to the hero sneaker: a low-top running sneaker, red upper with a curved white side stripe, white foam midsole with a small clear air bubble window, gum-brown rubber outsole, white laces, green cutting mat"
+ },
+ {
+  "t": 5.7,
+  "video": false,
+  "prompt": "Stylized 3D cartoon render, cel-shaded with clean thin black outlines, soft warm lighting, vibrant saturated colors, same art style as the reference image. Educational explainer style, vertical composition, keep the top fifth and bottom fifth calm and simple for captions. No text, no letters, no numbers, no logos, no brand marks. Top-down view of the hero sneaker: a low-top running sneaker, red upper with a curved white side stripe, white foam midsole with a small clear air bubble window, gum-brown rubber outsole, white laces standing on a pile of plain green banknotes on the green cutting mat, many banknotes flying away into the air, question-mark feeling"
+ },
+ {
+  "t": 8.1,
+  "video": true,
+  "prompt": "Stylized 3D cartoon render, cel-shaded with clean thin black outlines, soft warm lighting, vibrant saturated colors, same art style as the reference image. Educational explainer style, vertical composition, keep the top fifth and bottom fifth calm and simple for captions. No text, no letters, no numbers, no logos, no brand marks. Close-up of a big yellow utility cutter knife slicing the hero sneaker: a low-top running sneaker, red upper with a curved white side stripe, white foam midsole with a small clear air bubble window, gum-brown rubber outsole, white laces lengthwise in half on the green cutting mat, clean cut revealing inner layers"
+ },
+ {
+  "t": 9.3,
+  "video": false,
+  "prompt": "Stylized 3D cartoon render, cel-shaded with clean thin black outlines, soft warm lighting, vibrant saturated colors, same art style as the reference image. Educational explainer style, vertical composition, keep the top fifth and bottom fifth calm and simple for captions. No text, no letters, no numbers, no logos, no brand marks. Extreme close-up of the gum-brown rubber outsole of the sneaker lying alone on the green cutting mat, deep tread pattern, tweezers nearby"
+ },
+ {
+  "t": 11.4,
+  "video": false,
+  "prompt": "Stylized 3D cartoon render, cel-shaded with clean thin black outlines, soft warm lighting, vibrant saturated colors, same art style as the reference image. Educational explainer style, vertical composition, keep the top fifth and bottom fifth calm and simple for captions. No text, no letters, no numbers, no logos, no brand marks. Extreme close-up of the white foam midsole layer cut in half, porous foam texture, a clear air bubble capsule glowing softly in its heel, on the green cutting mat"
+ },
+ {
+  "t": 14.7,
+  "video": false,
+  "prompt": "Stylized 3D cartoon render, cel-shaded with clean thin black outlines, soft warm lighting, vibrant saturated colors, same art style as the reference image. Educational explainer style, vertical composition, keep the top fifth and bottom fifth calm and simple for captions. No text, no letters, no numbers, no logos, no brand marks. A thin soft insole layer floating above the cut sneaker on the green cutting mat, gentle glow, close-up"
+ },
+ {
+  "t": 16.5,
+  "video": false,
+  "prompt": "Stylized 3D cartoon render, cel-shaded with clean thin black outlines, soft warm lighting, vibrant saturated colors, same art style as the reference image. Educational explainer style, vertical composition, keep the top fifth and bottom fifth calm and simple for captions. No text, no letters, no numbers, no logos, no brand marks. Extreme close-up of the red fabric mesh upper of the sneaker, woven textile texture, a magnifying glass over it"
+ },
+ {
+  "t": 17.5,
+  "video": false,
+  "prompt": "Stylized 3D cartoon render, cel-shaded with clean thin black outlines, soft warm lighting, vibrant saturated colors, same art style as the reference image. Educational explainer style, vertical composition, keep the top fifth and bottom fifth calm and simple for captions. No text, no letters, no numbers, no logos, no brand marks. Close-up of white shoe laces being pulled out of the sneaker with tweezers on the green cutting mat"
+ },
+ {
+  "t": 19.1,
+  "video": false,
+  "prompt": "Stylized 3D cartoon render, cel-shaded with clean thin black outlines, soft warm lighting, vibrant saturated colors, same art style as the reference image. Educational explainer style, vertical composition, keep the top fifth and bottom fifth calm and simple for captions. No text, no letters, no numbers, no logos, no brand marks. Exploded view: all the layers of the sneaker (outsole, foam midsole with air bubble, insole, red upper, laces) floating stacked above the green cutting mat on the workbench, dotted guide lines"
+ },
+ {
+  "t": 20.3,
+  "video": false,
+  "prompt": "Stylized 3D cartoon render, cel-shaded with clean thin black outlines, soft warm lighting, vibrant saturated colors, same art style as the reference image. Educational explainer style, vertical composition, keep the top fifth and bottom fifth calm and simple for captions. No text, no letters, no numbers, no logos, no brand marks. A small vintage globe on the workbench turned to show Southeast Asia, with a tiny red pin on Vietnam, sneaker beside it"
+ },
+ {
+  "t": 22.2,
+  "video": false,
+  "prompt": "Stylized 3D cartoon render, cel-shaded with clean thin black outlines, soft warm lighting, vibrant saturated colors, same art style as the reference image. Educational explainer style, vertical composition, keep the top fifth and bottom fifth calm and simple for captions. No text, no letters, no numbers, no logos, no brand marks. Raw materials laid out on the green cutting mat: rolls of red fabric, sheets of white foam, blocks of brown rubber, spools of white lace"
+ },
+ {
+  "t": 23.2,
+  "video": false,
+  "prompt": "Stylized 3D cartoon render, cel-shaded with clean thin black outlines, soft warm lighting, vibrant saturated colors, same art style as the reference image. Educational explainer style, vertical composition, keep the top fifth and bottom fifth calm and simple for captions. No text, no letters, no numbers, no logos, no brand marks. Toy-like diorama of a sneaker factory interior with rows of industrial sewing machines and conveyor belts"
+ },
+ {
+  "t": 23.9,
+  "video": false,
+  "prompt": "Stylized 3D cartoon render, cel-shaded with clean thin black outlines, soft warm lighting, vibrant saturated colors, same art style as the reference image. Educational explainer style, vertical composition, keep the top fifth and bottom fifth calm and simple for captions. No text, no letters, no numbers, no logos, no brand marks. Toy-like diorama: small cartoon factory workers with round heads assembling red sneakers on an assembly line, busy and cheerful"
+ },
+ {
+  "t": 25.3,
+  "video": false,
+  "prompt": "Stylized 3D cartoon render, cel-shaded with clean thin black outlines, soft warm lighting, vibrant saturated colors, same art style as the reference image. Educational explainer style, vertical composition, keep the top fifth and bottom fifth calm and simple for captions. No text, no letters, no numbers, no logos, no brand marks. The miniature cartoon factory building on the workbench with a small stack of gold coins on its roof"
+ },
+ {
+  "t": 26.6,
+  "video": false,
+  "prompt": "Stylized 3D cartoon render, cel-shaded with clean thin black outlines, soft warm lighting, vibrant saturated colors, same art style as the reference image. Educational explainer style, vertical composition, keep the top fifth and bottom fifth calm and simple for captions. No text, no letters, no numbers, no logos, no brand marks. The sneaker on the green cutting mat next to a neat small stack of plain green banknotes, spotlight"
+ },
+ {
+  "t": 28.5,
+  "video": true,
+  "prompt": "Stylized 3D cartoon render, cel-shaded with clean thin black outlines, soft warm lighting, vibrant saturated colors, same art style as the reference image. Educational explainer style, vertical composition, keep the top fifth and bottom fifth calm and simple for captions. No text, no letters, no numbers, no logos, no brand marks. A toy container cargo ship sailing across a blue paper ocean on the wooden workbench, small waves, colorful containers"
+ },
+ {
+  "t": 31.1,
+  "video": false,
+  "prompt": "Stylized 3D cartoon render, cel-shaded with clean thin black outlines, soft warm lighting, vibrant saturated colors, same art style as the reference image. Educational explainer style, vertical composition, keep the top fifth and bottom fifth calm and simple for captions. No text, no letters, no numbers, no logos, no brand marks. Close-up of an open shipping container packed with hundreds of identical shoe boxes"
+ },
+ {
+  "t": 33.6,
+  "video": false,
+  "prompt": "Stylized 3D cartoon render, cel-shaded with clean thin black outlines, soft warm lighting, vibrant saturated colors, same art style as the reference image. Educational explainer style, vertical composition, keep the top fifth and bottom fifth calm and simple for captions. No text, no letters, no numbers, no logos, no brand marks. A single tiny gold coin next to a shoe box on the green cutting mat, dramatic small scale"
+ },
+ {
+  "t": 35.2,
+  "video": false,
+  "prompt": "Stylized 3D cartoon render, cel-shaded with clean thin black outlines, soft warm lighting, vibrant saturated colors, same art style as the reference image. Educational explainer style, vertical composition, keep the top fifth and bottom fifth calm and simple for captions. No text, no letters, no numbers, no logos, no brand marks. Toy diorama of a big modern sports-brand headquarters building with glass walls, a delivery truck arriving with shoe boxes"
+ },
+ {
+  "t": 37.9,
+  "video": false,
+  "prompt": "Stylized 3D cartoon render, cel-shaded with clean thin black outlines, soft warm lighting, vibrant saturated colors, same art style as the reference image. Educational explainer style, vertical composition, keep the top fifth and bottom fifth calm and simple for captions. No text, no letters, no numbers, no logos, no brand marks. Toy diorama of a sneaker shop counter, a cartoon seller with round head receiving a shoe box"
+ },
+ {
+  "t": 38.7,
+  "video": false,
+  "prompt": "Stylized 3D cartoon render, cel-shaded with clean thin black outlines, soft warm lighting, vibrant saturated colors, same art style as the reference image. Educational explainer style, vertical composition, keep the top fifth and bottom fifth calm and simple for captions. No text, no letters, no numbers, no logos, no brand marks. A medium stack of plain green banknotes next to the sneaker on the green cutting mat"
+ },
+ {
+  "t": 40.6,
+  "video": false,
+  "prompt": "Stylized 3D cartoon render, cel-shaded with clean thin black outlines, soft warm lighting, vibrant saturated colors, same art style as the reference image. Educational explainer style, vertical composition, keep the top fifth and bottom fifth calm and simple for captions. No text, no letters, no numbers, no logos, no brand marks. A cute pink piggy bank on the workbench with plain green banknotes going into its slot"
+ },
+ {
+  "t": 43.8,
+  "video": true,
+  "prompt": "Stylized 3D cartoon render, cel-shaded with clean thin black outlines, soft warm lighting, vibrant saturated colors, same art style as the reference image. Educational explainer style, vertical composition, keep the top fifth and bottom fifth calm and simple for captions. No text, no letters, no numbers, no logos, no brand marks. Plain green banknotes flying out of a pink piggy bank one by one and away into the air on the workbench"
+ },
+ {
+  "t": 45.2,
+  "video": false,
+  "prompt": "Stylized 3D cartoon render, cel-shaded with clean thin black outlines, soft warm lighting, vibrant saturated colors, same art style as the reference image. Educational explainer style, vertical composition, keep the top fifth and bottom fifth calm and simple for captions. No text, no letters, no numbers, no logos, no brand marks. A designer's desk with sneaker sketches on paper, colored markers, a drawing tablet"
+ },
+ {
+  "t": 46.1,
+  "video": false,
+  "prompt": "Stylized 3D cartoon render, cel-shaded with clean thin black outlines, soft warm lighting, vibrant saturated colors, same art style as the reference image. Educational explainer style, vertical composition, keep the top fifth and bottom fifth calm and simple for captions. No text, no letters, no numbers, no logos, no brand marks. A testing lab: the sneaker clamped in a mechanical bending machine, a scientist with round head in a white coat watching"
+ },
+ {
+  "t": 47.0,
+  "video": false,
+  "prompt": "Stylized 3D cartoon render, cel-shaded with clean thin black outlines, soft warm lighting, vibrant saturated colors, same art style as the reference image. Educational explainer style, vertical composition, keep the top fifth and bottom fifth calm and simple for captions. No text, no letters, no numbers, no logos, no brand marks. Toy diorama of an office floor full of cartoon employees with round heads at desks with computers"
+ },
+ {
+  "t": 48.5,
+  "video": false,
+  "prompt": "Stylized 3D cartoon render, cel-shaded with clean thin black outlines, soft warm lighting, vibrant saturated colors, same art style as the reference image. Educational explainer style, vertical composition, keep the top fifth and bottom fifth calm and simple for captions. No text, no letters, no numbers, no logos, no brand marks. A giant city billboard showing a huge sneaker picture, TV cameras and spotlights in front"
+ },
+ {
+  "t": 49.7,
+  "video": false,
+  "prompt": "Stylized 3D cartoon render, cel-shaded with clean thin black outlines, soft warm lighting, vibrant saturated colors, same art style as the reference image. Educational explainer style, vertical composition, keep the top fifth and bottom fifth calm and simple for captions. No text, no letters, no numbers, no logos, no brand marks. A mountain of plain green banknotes as tall as a building, tiny cartoon people at its foot looking up"
+ },
+ {
+  "t": 52.4,
+  "video": false,
+  "prompt": "Stylized 3D cartoon render, cel-shaded with clean thin black outlines, soft warm lighting, vibrant saturated colors, same art style as the reference image. Educational explainer style, vertical composition, keep the top fifth and bottom fifth calm and simple for captions. No text, no letters, no numbers, no logos, no brand marks. A generic cartoon basketball player with round head (not a real person) dunking in a stadium full of camera flashes, wearing red sneakers"
+ },
+ {
+  "t": 53.9,
+  "video": false,
+  "prompt": "Stylized 3D cartoon render, cel-shaded with clean thin black outlines, soft warm lighting, vibrant saturated colors, same art style as the reference image. Educational explainer style, vertical composition, keep the top fifth and bottom fifth calm and simple for captions. No text, no letters, no numbers, no logos, no brand marks. A tiny stack of only four gold coins alone in the middle of the big green cutting mat, single spotlight, lots of empty space"
+ },
+ {
+  "t": 59.8,
+  "video": false,
+  "prompt": "Stylized 3D cartoon render, cel-shaded with clean thin black outlines, soft warm lighting, vibrant saturated colors, same art style as the reference image. Educational explainer style, vertical composition, keep the top fifth and bottom fifth calm and simple for captions. No text, no letters, no numbers, no logos, no brand marks. Toy diorama of a sneaker store interior with walls of sneakers on shelves, warm lights"
+ },
+ {
+  "t": 62.2,
+  "video": false,
+  "prompt": "Stylized 3D cartoon render, cel-shaded with clean thin black outlines, soft warm lighting, vibrant saturated colors, same art style as the reference image. Educational explainer style, vertical composition, keep the top fifth and bottom fifth calm and simple for captions. No text, no letters, no numbers, no logos, no brand marks. Toy diorama: the sneaker store storefront with a big key and a rent envelope, cartoon sellers with round heads folding shoe boxes"
+ },
+ {
+  "t": 63.9,
+  "video": false,
+  "prompt": "Stylized 3D cartoon render, cel-shaded with clean thin black outlines, soft warm lighting, vibrant saturated colors, same art style as the reference image. Educational explainer style, vertical composition, keep the top fifth and bottom fifth calm and simple for captions. No text, no letters, no numbers, no logos, no brand marks. A stock room with tall shelves full of shoe boxes, a cartoon employee with round head on a ladder"
+ },
+ {
+  "t": 65.2,
+  "video": false,
+  "prompt": "Stylized 3D cartoon render, cel-shaded with clean thin black outlines, soft warm lighting, vibrant saturated colors, same art style as the reference image. Educational explainer style, vertical composition, keep the top fifth and bottom fifth calm and simple for captions. No text, no letters, no numbers, no logos, no brand marks. An open old cash register with only a few gold coins inside"
+ },
+ {
+  "t": 67.1,
+  "video": false,
+  "prompt": "Stylized 3D cartoon render, cel-shaded with clean thin black outlines, soft warm lighting, vibrant saturated colors, same art style as the reference image. Educational explainer style, vertical composition, keep the top fifth and bottom fifth calm and simple for captions. No text, no letters, no numbers, no logos, no brand marks. Two identical red sneakers side by side on the green cutting mat, one plain without side stripe, one with the white curved side stripe, comparison"
+ },
+ {
+  "t": 69.9,
+  "video": false,
+  "prompt": "Stylized 3D cartoon render, cel-shaded with clean thin black outlines, soft warm lighting, vibrant saturated colors, same art style as the reference image. Educational explainer style, vertical composition, keep the top fifth and bottom fifth calm and simple for captions. No text, no letters, no numbers, no logos, no brand marks. A small heap of raw brown rubber chunks next to the shiny hero sneaker on the green cutting mat"
+ },
+ {
+  "t": 72.7,
+  "video": true,
+  "prompt": "Stylized 3D cartoon render, cel-shaded with clean thin black outlines, soft warm lighting, vibrant saturated colors, same art style as the reference image. Educational explainer style, vertical composition, keep the top fifth and bottom fifth calm and simple for captions. No text, no letters, no numbers, no logos, no brand marks. Close-up of the white curved side stripe on the sneaker starting to glow golden, light rays, sparkles"
+ },
+ {
+  "t": 74.0,
+  "video": false,
+  "prompt": "Stylized 3D cartoon render, cel-shaded with clean thin black outlines, soft warm lighting, vibrant saturated colors, same art style as the reference image. Educational explainer style, vertical composition, keep the top fifth and bottom fifth calm and simple for captions. No text, no letters, no numbers, no logos, no brand marks. 1985 retro scene: a 1980s basketball arena, crowd, a red-black-white high-top basketball sneaker on a pedestal in a spotlight"
+ },
+ {
+  "t": 77.0,
+  "video": false,
+  "prompt": "Stylized 3D cartoon render, cel-shaded with clean thin black outlines, soft warm lighting, vibrant saturated colors, same art style as the reference image. Educational explainer style, vertical composition, keep the top fifth and bottom fifth calm and simple for captions. No text, no letters, no numbers, no logos, no brand marks. 1980s street scene: a long queue of cartoon people with round heads in 80s clothes outside a shoe store, holding shoe boxes, banknotes raining"
+ },
+ {
+  "t": 80.1,
+  "video": false,
+  "prompt": "Stylized 3D cartoon render, cel-shaded with clean thin black outlines, soft warm lighting, vibrant saturated colors, same art style as the reference image. Educational explainer style, vertical composition, keep the top fifth and bottom fifth calm and simple for captions. No text, no letters, no numbers, no logos, no brand marks. Back on the workbench: the hero sneaker on the green cutting mat in warm lamp light, beside it the same sneaker without any side stripe, both facing camera"
+ },
+ {
+  "t": 84.7,
+  "video": false,
+  "prompt": "Stylized 3D cartoon render, cel-shaded with clean thin black outlines, soft warm lighting, vibrant saturated colors, same art style as the reference image. Educational explainer style, vertical composition, keep the top fifth and bottom fifth calm and simple for captions. No text, no letters, no numbers, no logos, no brand marks. Wide cozy view of the whole workbench with the pegboard of tools, the yellow lamp and the sneaker on the green cutting mat, inviting"
+ }
+]

@@ -1,0 +1,5 @@
+pop/pop_01_b715.wav {'titre': 'Pop 01.wav', 'auteur': 'MATRIXXX_', 'licence': 'CC0', 'lien': 'https://freesound.org/people/MATRIXXX_/sounds/506546', 'source': 'freesound'
+whoosh/little_whoosh_3_9681.wav {'titre': 'Little Whoosh 3', 'auteur': 'ch_ase', 'licence': 'CC0', 'lien': 'https://freesound.org/people/ch_ase/sounds/423798', 'source': 'freesound',
+whoosh/swipe_whoosh_b7ae.wav {'titre': 'Swipe Whoosh', 'auteur': 'qubodup', 'licence': 'CC0', 'lien': 'https://freesound.org/people/qubodup/sounds/60007', 'source': 'freesound', '
+hit/cinematic_impact_2e29.wav {'titre': 'Cinematic Impact', 'auteur': 'Rizzard', 'licence': 'CC0', 'lien': 'https://freesound.org/people/Rizzard/sounds/559387', 'source': 'freesoun
+chime/ding_bf1d.wav {'titre': 'ding.wav', 'auteur': 'Daphne_in_Wonderland', 'licence': 'CC0', 'lien': 'https://freesound.org/people/Daphne_in_Wonderland/sounds/127149', '
