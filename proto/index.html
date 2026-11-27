@@ -1,0 +1,45 @@
+<!doctype html><html><body style="margin:0;background:#000"><canvas id="c" width="1080" height="1920"></canvas>
+<script type="module">
+import * as T from './three.js';
+const r=new T.WebGLRenderer({canvas:document.getElementById('c'),antialias:true,preserveDrawingBuffer:true});
+r.setSize(1080,1920,false); r.shadowMap.enabled=true; r.shadowMap.type=T.PCFSoftShadowMap; r.outputColorSpace=T.SRGBColorSpace;
+const s=new T.Scene(); s.background=new T.Color('#8f9bb0');
+const cam=new T.PerspectiveCamera(38,1080/1920,.1,100);
+// rampe de toon à 3 niveaux
+const g=new Uint8Array([90,170,255]); const grad=new T.DataTexture(g,3,1,T.RedFormat); grad.magFilter=grad.minFilter=T.NearestFilter; grad.needsUpdate=true;
+const M=(c,o={})=>new T.MeshToonMaterial({color:c,gradientMap:grad,...o});
+const OUT=new T.MeshBasicMaterial({color:'#1b1b22',side:T.BackSide});
+function add(geo,mat,x,y,z,parent=s,ol=.012){const m=new T.Mesh(geo,mat);m.position.set(x,y,z);m.castShadow=m.receiveShadow=true;parent.add(m);
+ if(ol){const o=new T.Mesh(geo,OUT);o.scale.setScalar(1);o.onBeforeRender=()=>{};const e=new T.Mesh(geo,OUT);geo.computeBoundingBox();const b=geo.boundingBox,sz=new T.Vector3();b.getSize(sz);e.scale.set(1+ol*2/Math.max(sz.x,.01),1+ol*2/Math.max(sz.y,.01),1+ol*2/Math.max(sz.z,.01));m.add(e);} return m;}
+const box=(w,h,d)=>new T.BoxGeometry(w,h,d);
+// mur + sol
+add(box(20,12,.2),M('#c9cfdc'),0,4,-3,s,0);
+add(box(20,.2,20),M('#b8b0a6'),0,-2.1,0,s,0);
+// établi
+add(box(7,.25,3.2),M('#e0a35a'),0,0,0);
+for(const [x,z] of [[-3.2,-1.3],[3.2,-1.3],[-3.2,1.3],[3.2,1.3]]) add(box(.25,2,.25),M('#c98a45'),x,-1.1,z);
+add(box(6.6,.12,2.6),M('#d39350'),0,-1.6,0);
+// tapis de découpe vert (nous : vert, pas bleu) avec grille dessinée
+const cv=document.createElement('canvas');cv.width=cv.height=1024;const x=cv.getContext('2d');x.fillStyle='#2f8f6a';x.fillRect(0,0,1024,1024);x.strokeStyle='rgba(255,255,255,.35)';x.lineWidth=2;for(let i=0;i<=1024;i+=32){x.beginPath();x.moveTo(i,0);x.lineTo(i,1024);x.stroke();x.beginPath();x.moveTo(0,i);x.lineTo(1024,i);x.stroke();}x.lineWidth=4;x.strokeStyle='rgba(255,255,255,.6)';for(let i=0;i<=1024;i+=160){x.beginPath();x.moveTo(i,0);x.lineTo(i,1024);x.stroke();x.beginPath();x.moveTo(0,i);x.lineTo(1024,i);x.stroke();}
+const tx=new T.CanvasTexture(cv);tx.colorSpace=T.SRGBColorSpace;tx.anisotropy=8;
+add(box(4.2,.03,2.4),M('#ffffff',{map:tx}),.2,.14,.2);
+// panneau perforé
+const pv=document.createElement('canvas');pv.width=1024;pv.height=512;const p=pv.getContext('2d');p.fillStyle='#d8b07a';p.fillRect(0,0,1024,512);p.fillStyle='#7a5a35';for(let i=12;i<1024;i+=24)for(let j=12;j<512;j+=24){p.beginPath();p.arc(i,j,3.5,0,7);p.fill();}
+const pt=new T.CanvasTexture(pv);pt.colorSpace=T.SRGBColorSpace;
+add(box(6.6,3.2,.12),M('#ffffff',{map:pt}),0,1.9,-1.5);
+// outils
+const tool=(x,c,h)=>{add(box(.1,h,.06),M('#9aa3ad'),x,2.3-h/2,-1.4);add(box(.16,.5,.1),M(c),x,2.55,-1.38);};
+[[-2.4,'#e23b3b',.9],[-2.1,'#f2c230',.8],[-1.8,'#3b7be2',1],[-1.5,'#e23b3b',.7],[2,'#f2c230',.9],[2.3,'#3b7be2',.8]].forEach(a=>tool(...a));
+add(box(1.4,.18,.08),M('#6b4a2b'),-.4,2.7,-1.4); add(box(.25,.5,.15),M('#888e96'),-.95,2.5,-1.38);
+// objet du jour : une manette de jeu (exemple), corps arrondi
+const ctrl=new T.Group();s.add(ctrl);ctrl.position.set(.2,.45,.3);
+const body=new T.CapsuleGeometry(.38,1.0,8,24);body.rotateZ(Math.PI/2);body.scale(1,.55,1);
+add(body,M('#f4f4f6'),0,0,0,ctrl,.02);
+for(const [bx,c] of [[.45,'#e23b3b'],[.62,'#3b7be2']]) add(new T.CylinderGeometry(.08,.08,.12,20),M(c),bx,.18,-.05,ctrl,.01);
+add(new T.CylinderGeometry(.12,.12,.12,20),M('#333842'),-.45,.18,0,ctrl,.01);
+// lumières
+s.add(new T.HemisphereLight('#ffffff','#8a8070',1.2));
+const d=new T.DirectionalLight('#fff5e0',2.4);d.position.set(4,8,5);d.castShadow=true;d.shadow.mapSize.set(2048,2048);d.shadow.camera.left=-6;d.shadow.camera.right=6;d.shadow.camera.top=6;d.shadow.camera.bottom=-6;d.shadow.bias=-.0005;s.add(d);
+window.frame=(t)=>{const a=-.35+t*.12;cam.position.set(Math.sin(a)*10,6-t*.2,Math.cos(a)*10);cam.lookAt(0,1,0);ctrl.rotation.y=t*.6;ctrl.position.y=.45+Math.sin(t*2)*.05;r.render(s,cam);return document.getElementById('c').toDataURL('image/jpeg',.9);};
+window.ready=true;
+</script></body></html>
