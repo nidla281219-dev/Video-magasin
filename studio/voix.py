@@ -7,7 +7,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from align import transcribe, align
 
 # À remplir quand l'utilisateur a choisi sa voix (voir voix_essais/liste.md).
-VOIX = {'voice_id': os.environ.get('VOIX_ID', ''), 'public_owner_id': os.environ.get('VOIX_OWNER', ''), 'model_id': 'eleven_v4',
+VOIX = {'voice_id': os.environ.get('VOIX_ID') or 'cjVigY5qzO86Huf0OWal', 'public_owner_id': os.environ.get('VOIX_OWNER', ''), 'model_id': 'eleven_v4',
         'stability': 0.5, 'similarity_boost': 0.75, 'speed': 1.08, 'style': 0.15}
 H = lambda k: {'xi-api-key': k, 'Content-Type': 'application/json'}
 

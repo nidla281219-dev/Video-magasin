@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       video: {description: "dossier dans videos/ (ex. 01_coca)", default: "01_coca"}
-      voix_id: {description: "voice_id ElevenLabs", required: true}
+      voix_id: {description: "voice_id ElevenLabs (Eric par défaut)", default: "cjVigY5qzO86Huf0OWal"}
       owner: {description: "public_owner_id (voix de la bibliothèque, sinon vide)", default: ""}
 permissions: {contents: write}
 jobs:
