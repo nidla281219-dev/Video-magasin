@@ -1,0 +1,46 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:L;src:url(lilita.woff2)}
+body{margin:0;background:#0000}
+.t{font-family:L;fill:#fff;stroke:#16161d;stroke-width:14;paint-order:stroke;letter-spacing:2px}
+</style></head><body>
+<svg id="icone" width="800" height="800" viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+  <radialGradient id="glow" cx="50%" cy="60%" r="55%"><stop offset="0" stop-color="#fff6b0"/><stop offset=".45" stop-color="#ffd23a"/><stop offset="1" stop-color="#ff9a1f" stop-opacity="0"/></radialGradient>
+ </defs>
+ <circle cx="400" cy="400" r="390" fill="#2f8f6a"/>
+ <clipPath id="cl"><circle cx="400" cy="400" r="385"/></clipPath>
+ <g clip-path="url(#cl)" stroke="#ffffff" stroke-opacity=".16" stroke-width="4">
+  <path d="M0 200H800M0 300H800M0 400H800M0 500H800M0 600H800M200 0V800M300 0V800M400 0V800M500 0V800M600 0V800"/>
+ </g>
+ <circle cx="400" cy="400" r="390" fill="none" stroke="#16161d" stroke-width="20"/>
+ <!-- lueur sous le capot -->
+ <ellipse cx="400" cy="470" rx="300" ry="200" fill="url(#glow)"/>
+ <!-- engrenages -->
+ <g stroke="#16161d" stroke-width="12" stroke-linejoin="round">
+  <g transform="translate(330 500)"><path fill="#ffb31f" d="M-20-95h40l6 28 22 9 24-16 28 28-16 24 9 22 28 6v40l-28 6-9 22 16 24-28 28-24-16-22 9-6 28h-40l-6-28-22-9-24 16-28-28 16-24-9-22-28-6v-40l28-6 9-22-16-24 28-28 24 16 22-9z"/><circle r="30" fill="#16161d"/></g>
+  <g transform="translate(490 540) rotate(20) scale(.68)"><path fill="#ff7a2e" d="M-20-95h40l6 28 22 9 24-16 28 28-16 24 9 22 28 6v40l-28 6-9 22 16 24-28 28-24-16-22 9-6 28h-40l-6-28-22-9-24 16-28-28 16-24 9-22-28-6v-40l28-6 9-22-16-24 28-28 24 16 22-9z"/><circle r="30" fill="#16161d"/></g>
+ </g>
+ <!-- bloc moteur / caisse -->
+ <path d="M110 600 L690 600 L650 700 L150 700 Z" fill="#e23b3b" stroke="#16161d" stroke-width="16" stroke-linejoin="round"/>
+ <path d="M150 640 H650" stroke="#ff8a8a" stroke-width="14" stroke-linecap="round"/>
+ <!-- capot levé -->
+ <g transform="rotate(-16 120 330)">
+  <path d="M110 330 Q400 170 700 330 L700 395 Q400 250 110 395 Z" fill="#ff4b4b" stroke="#16161d" stroke-width="16" stroke-linejoin="round"/>
+  <path d="M190 320 Q400 220 610 320" fill="none" stroke="#ffb3b3" stroke-width="12" stroke-linecap="round"/>
+ </g>
+ <!-- béquille -->
+ <path d="M640 600 L600 300" stroke="#16161d" stroke-width="14" stroke-linecap="round"/>
+</svg>
+<svg id="banniere" width="2560" height="1440" viewBox="0 0 2560 1440" xmlns="http://www.w3.org/2000/svg">
+ <rect width="2560" height="1440" fill="#2f8f6a"/>
+ <g stroke="#fff" stroke-opacity=".14" stroke-width="3"><path id="grid"/></g>
+ <image href="" id="ico" x="640" y="520" width="400" height="400"/>
+ <text class="t" x="1110" y="700" font-size="170">SOUS LE</text>
+ <text class="t" x="1110" y="860" font-size="170" style="fill:#ffd23a">CAPOT</text>
+ <text x="1116" y="925" font-size="52" style="font-family:L;fill:#e8fff4">On démonte les objets célèbres.</text>
+</svg>
+<script>
+let d='';for(let i=0;i<=2560;i+=80)d+=`M${i} 0V1440`;for(let j=0;j<=1440;j+=80)d+=`M0 ${j}H2560`;document.getElementById('grid').setAttribute('d',d);
+const s=new XMLSerializer().serializeToString(document.getElementById('icone'));
+document.getElementById('ico').setAttribute('href','data:image/svg+xml;base64,'+btoa(unescape(encodeURIComponent(s))));
+</script></body></html>

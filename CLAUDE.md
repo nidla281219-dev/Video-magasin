@@ -1,4 +1,4 @@
-# Chaîne « on démonte un objet » — contexte pour Claude (à lire en premier)
+# Sous le Capot (chaîne « on démonte un objet ») — contexte pour Claude (à lire en premier)
 
 Nouvelle chaîne (27.11.2026), même propriétaire qu'Énigmo et le Pays de Tous (ne rien mélanger). Tutoiement, réponses COURTES en français, il lit sur téléphone.
 
@@ -14,7 +14,8 @@ Inspiration de genre seulement (vidéo de référence montrée le 27.11 : carte 
 ## Fabrication
 - Images : moteur three.js façon dessin animé (MeshToon + contours noirs), rendu image par image avec Playwright (même principe que pays-de-tous/studio/render.js). Prototype : proto/.
 - Higgsfield (validé par l'utilisateur le 27.11) : seulement pour quelques plans compliqués, en gardant le style dessin animé. 886 crédits au 27.11 : annoncer le coût avant de générer.
-- Voix ElevenLabs + calage Whisper (repris d'Énigmo / Pays de Tous). Jamais de voix chuchotée.
+- Voix : Higgsfield seed_audio (≈ 0,9 crédit la phrase ; pas de clé ElevenLabs dans ce dépôt). Essais 27.11 : Julian, Orion, Andre. Calage Whisper. Jamais de voix chuchotée.
+- Marque : marque/ (logo_800.png, banniere_2560x1440.png, source logo.html, `node marque/rendre.js`).
 - Il VALIDE le script avant toute fabrication. Ne jamais publier sans son accord.
 - Faits : vérifier chaque chiffre ; dire « la légende dit » quand ce n'est pas prouvé.
 - Secrets uniquement dans les secrets GitHub, jamais dans le dépôt ni le chat.
