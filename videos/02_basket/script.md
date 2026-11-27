@@ -25,6 +25,6 @@ Au final, sur ta basket à 100 dollars, Nike gagne environ 4 à 5 dollars.
 Et les 50 autres ? C'est le magasin : le loyer, les vendeurs, les stocks. Lui aussi garde seulement quelques dollars.
 
 [Retour à la basket entière, le logo s'illumine]
-Alors pourquoi personne ne la vend moins cher ? Parce que ce que tu achètes, ce n'est pas du caoutchouc. C'est le logo. En 1985, la première Air Jordan a rapporté plus de 100 millions de dollars en un an. Avec quasiment la même semelle que les autres.
+Alors pourquoi personne ne la vend moins cher ? Parce que ce que tu achètes, ce n'est pas du caoutchouc. C'est le logo. En 1985, la première Air Jordan a rapporté plus de 100 millions de dollars dès sa première année.
 
 Et toi, tu paierais 100 dollars pour la même basket, sans le logo ? Dis-le en commentaire. Abonne-toi : la semaine prochaine, on démonte autre chose.
